@@ -18,8 +18,8 @@ To implement a program that tracks the first unique (non-repeating) number in a 
 ```java
 /*
 Program to tracks the first unique (non-repeating) number in a stream of integers using a LinkedHashMap.
-Developed by: Rohit GP
-RegisterNumber: 212224220082
+Developed by: Tauqir Ahmed S
+RegisterNumber: 212224040349
 */
 
 import java.util.*;
