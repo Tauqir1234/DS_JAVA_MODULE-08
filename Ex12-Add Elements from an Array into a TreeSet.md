@@ -17,8 +17,8 @@ To write a Java program that adds elements from an array into a TreeSet and disp
 ```java
 /*
 Program that adds elements from an array into a TreeSet and displays the elements in sorted order.
-Developed by: Rohit GP
-RegisterNumber: 212224220082
+Developed by: Tauqir Ahmed S
+RegisterNumber: 212224040349
 */
 
 import java.util.*;
