@@ -17,8 +17,8 @@ To convert a collection of distinct integers stored in a HashSet into an ArrayLi
 ```java
 /*
 Program to To convert a collection of distinct integers stored in a HashSet into an ArrayList and display its contents.
-Developed by: Rohit GP
-RegisterNumber: 212224220082
+Developed by: Tauqir Ahmed S
+RegisterNumber: 212224040349
 */
 
 import java.util.*;
